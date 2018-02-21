@@ -1,6 +1,14 @@
 [Sidebar navigation](_Sidebar)
 
-<p style="background-color: #F6F6D0; color: #000; padding: 0.4em;">
+<style>
+.content_warning {
+  background-color: #F6F6D0;
+  color: #000;
+  padding: 0.4em;
+}
+</style>
+
+<p class="content_warning">
 <em>The content below is only preliminary notes and not a complete wiki page.</em> These notes serve as a framework for how this page should be written and are not the final content. <a href="https://github.com/csf-dev/CSF.Screenplay/issues/122">Issue #122</a> is open to transform these notes into useful documentation pages.
 </p>
 
