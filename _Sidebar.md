@@ -1,5 +1,3 @@
-[Wiki homepage]
-
 ## What is Screenplay?
 * [Core screenplay concepts]
 * [Actors, cast and the stage]
