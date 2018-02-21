@@ -1,6 +1,6 @@
 [Sidebar navigation](_Sidebar)
 
-<style>
+<style type="text/css">
 .content_warning {
   background-color: #F6F6D0;
   color: #000;
