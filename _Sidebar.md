@@ -1,13 +1,21 @@
 ## What is Screenplay?
-* [Core screenplay concepts]
-* [Actors, cast and the stage]
+* [Screenplay in the testing stack](ScreenplayInTheTestingStack.md)
+* [Makeup of a Screenplay test](MakeupOfAScreenplayTest.md)
+* [The cast & the stage](TheCastAndStage.md)
+
+## Tutorials
+* [NUnit](NUnitTutorial.md)
+* [SpecFlow](SpecFlowTutorial.md)
 
 ## Installing Screenplay
 * [Using Screenplay with NUnit]
 * [Using Screenplay with SpecFlow]
 * [Configuring your integration]
+    * [Configure dependency injection](DependencyInjection.md)
 
 ## Writing Screenplay tests
+* [Getting an actor](Actors.md)
+    * [Personas (actor templates)](Personas.md)
 * [Writing tasks]
 * [Getting reports]
 * [Working with JSON APIs]
@@ -15,12 +23,12 @@
 * [Using the stopwatch]
 * [Writing tests]
 
-## Developing Screenplay
+## Advanced Screenplay
+* Reference
 * [Extending Screenplay]
+* [New test framework integrations](TestingIntegrations.md)
 
 [Wiki homepage]: Home
-[Core screenplay concepts]: ScreenplayConcepts
-[screenplay concepts page]: ScreenplayConcepts
 [the Selenium project]: https://github.com/csf-dev/CSF.Screenplay.Selenium
 [Extending Screenplay]: ExtendingScreenplay
 [Getting reports]: GettingReports

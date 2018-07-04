@@ -1,42 +1,24 @@
-*The content below is only preliminary notes and not a complete wiki page.*
-These notes serve as a framework for how this page should be written and are not the final content.
-[Issue #122](https://github.com/csf-dev/CSF.Screenplay/issues/122) is open to transform these notes into useful documentation pages.
+Screenplay is a *software design pattern* and accompanying library code which helps developers write reusable logic for [Behaviour Driven Development] tests. Screenplay [integrates with and extends the testing framework]. The recommended integration is for the [SpecFlow] testing framework. There is also an [NUnit] integration available.
 
----
+Test logic is written and composed using [Screenplay's building blocks], which in-turn control the system under test.
 
-## Introduction
-Keep the introduction incredibly brief, and link to the [screenplay concepts page].
+Another important feature is the creation of detailed [test reports] which provide a step-by-step breakdown of what happened during the test. These reports may be viewed in a number of formats, including interactive HTML pages or plain human-readable text.
 
-## Example
-Use an NUnit example because it will be more terse and recognisable. Provide no explanation, but link to the [Using Screenplay with NUnit] section.
+[Behaviour Driven Development]: https://en.wikipedia.org/wiki/Behavior-driven_development
+[integrates with and extends the testing framework]: ScreenplayInTheTestingStack
+[Screenplay's building blocks]: MakeupOfAScreenplayTest
+[NUnit]: http://nunit.org/
+[SpecFlow]: http://specflow.org/
+[test reports]: GettingReports.md
 
-Also, prominently feature that Screenplay works well with SpecFlow, and link to [the SpecFlow section].
+## Tutorial: Your first test
+There are two step-by-step tutorials available for writing your first Screenplay tests:
+* [Read the NUnit tutorial]
+* [Read the SpecFlow tutorial]
 
-## Start using Screenplay
-Include some words about how to start using Screenplay with your project.
+## Reference
+Once you have the basics, [the Screenplay reference] provides more information about how specific APIs are used.
 
-1. Create a test assembly
-2. [Install the NuGet package]
-3. [Configure your integration]
-4. [Write some tasks]
-5. [Write your tests]
-
-[Core screenplay concepts]: ScreenplayConcepts
-[screenplay concepts page]: ScreenplayConcepts
-[the Selenium project]: https://github.com/csf-dev/CSF.Screenplay.Selenium
-[Extending Screenplay]: ExtendingScreenplay
-[Getting reports]: GettingReports
-[Using Screenplay with NUnit]: NUnitIntegration
-[Using Screenplay with SpecFlow]: SpecFlowIntegration
-[the SpecFlow section]: SpecFlowIntegration
-[Writing tasks]: WritingTasks
-[Working with JSON APIs]: WorkingWithJsonAPIs
-[Actors, cast and the stage]: ActorsCastAndStage
-[Configuring your integration]: ConfiguringIntegrations
-[Using the stopwatch]: TheStopwatch
-[Writing tests]: WritingTests
-[Install the NuGet package]: NuGetPackages
-[Configure your integration]: ConfiguringIntegrations
-[Write some tasks]: WritingTasks
-[Write your tests]: WritingTests
-[Working with Selenium WebDriver]: ScreenplayForSelenium
+[Read the NUnit tutorial]: NUnitTutorial.md
+[Read the SpecFlow tutorial]: SpecFlowTutorial.md
+[the Screenplay reference]: ScreenplayReference.md
