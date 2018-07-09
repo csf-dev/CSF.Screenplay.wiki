@@ -10,7 +10,7 @@ All Screenplay tests begin with an **Actor**. The actor *represents something ex
 
 Actors have **Abilities** which enable **Actions** and **Questions** to interact with the software under test. During the course of a test scenario, an actor is identified by a **name**. Two actors *in the same scenario* may not share the same name.
 
-> Where *many different test scenarios* need an actor with the same conceptual role you are encouraged to reuse the same name for each, as if it were the same actor. The effect is that your test suite will accumulate up a collection of well-known actors. Screenplay formalises this via **[Personas](Personas)** - classes which describe a 'type of actor' along with their name & abilities.
+> Where *many different test scenarios* need an actor with the same conceptual role you are encouraged to reuse the same name for each, as if it were the same actor. The effect is that your test suite will accumulate a collection of well-known actors. Screenplay formalises this via **[Personas](Personas)** - classes which describe a 'type of actor' along with their name & abilities.
 
 ## Abilities
 The lowest-level interactions with the application are defined by **Actions** & **Questions**. Abilities provide the dependencies for those interactions to do their work. For example, in *end-to-end acceptance tests* for a web application, an object will be required which provides an API by which a web browser is controlled.

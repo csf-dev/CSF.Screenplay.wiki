@@ -19,6 +19,6 @@ There are two step-by-step tutorials available for writing your first Screenplay
 ## Reference
 Once you have the basics, [the Screenplay reference] provides more information about how specific APIs are used.
 
-[Read the NUnit tutorial]: NUnitTutorial.md
-[Read the SpecFlow tutorial]: SpecFlowTutorial.md
-[the Screenplay reference]: ScreenplayReference.md
+[Read the NUnit tutorial]: NUnitTutorial
+[Read the SpecFlow tutorial]: SpecFlowTutorial
+[the Screenplay reference]: ScreenplayReference

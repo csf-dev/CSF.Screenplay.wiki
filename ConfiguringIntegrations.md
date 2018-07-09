@@ -4,7 +4,7 @@ These notes serve as a framework for how this page should be written and are not
 
 ---
 
-* How to configure FlexDi
+* Link to dependency injection docs page
 * Helper methods which set things up for you
 * Per-test run and per-scenario registrations
 * Note that these steps are common to NUnit and SpecFlow
