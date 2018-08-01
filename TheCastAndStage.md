@@ -1,5 +1,3 @@
-# TheCastAndStage
-
 Two concepts exist in Screenplay which exist to help manage **[Actors]**, these are the **Cast** and the **Stage**.
 
 [Actors]: MakeupOfAScreenplayTest#Actors

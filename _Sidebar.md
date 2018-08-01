@@ -24,7 +24,7 @@
 * [Writing tests]
 
 ## Advanced Screenplay
-* Reference
+* [Reference](ScreenplayReference)
 * [Extending Screenplay]
 * [New test framework integrations](TestingIntegrations.md)
 
