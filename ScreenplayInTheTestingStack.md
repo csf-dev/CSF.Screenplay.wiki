@@ -3,7 +3,7 @@ The Screenplay framework is developed separately to any testing frameworks, it i
 
 [write integrations for other test frameworks]: TestingIntegrations.md
 
-*Include a layer diagram here showing where Screenplay lives relative to the test frameworks and external dependencies.*
+![Architecture diagram showing Screenplay in the testing stack](ScreenplayInTheTestingStack.png)
 
 ### Where is it appropriate to use Screenplay?
 Let's consider the three common types of tests (along with some brief definitions).
