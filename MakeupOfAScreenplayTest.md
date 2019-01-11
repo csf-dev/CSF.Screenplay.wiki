@@ -1,7 +1,7 @@
 ## Summary
 Screenplay tests are about **Actors** performing **Tasks** which describe their interactions with the application. High-level tasks are created by composing lower-level ones. The most granular interactions are named **Actions** ("do something") & **Questions** ("read/get something"). Actions & questions interact with the application under test by way of **Abilities** which the actor provides.
 
-*Include a testing architecture diagram here* 
+![Screenplay architecture diagram](ScreenplayArchitecture.png)
 
 The type of class which test writers are likely to spend most of their time writing are **Tasks**.
 
