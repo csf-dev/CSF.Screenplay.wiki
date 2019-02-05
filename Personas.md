@@ -1,5 +1,9 @@
 # Personas
-A **persona** is a class which describes an actor; essentially a reusable template for creating them. A persona provides the actor's **name** and may also provide a set of **[abilities]** which the actor should always have.
+A **persona** is a class which describes a well-known **actor**.  When used, it provides the actor's **name** and a set of **[abilities]**, serving as a template for configuring actor objects to a specification.
+
+Development teams are encouraged to create a persona class for each well-known actor. That persona should be used to create the actor and configure their normal abilities, corresponding to the actor's role in test scenarios.
+
+By using actors with standard names and abilities they will become recognisable in tests, aiding communication and understanding.
 
 [abilities]: MakeupOfAScreenplayTest#Abilities
 
@@ -38,3 +42,12 @@ var matthew = cast.Get<Matthew>();
 [the **Cast** and **Stage**]: TheCastAndStage
 
 **ICast.Get** is always safe to use. The cast will only create the actor if they do not already exist.
+
+## Tips
+To help team members remember actors and their corresponding roles, consider using a *mnemonic naming convention*. This means using a name which reminds you of their role.
+
+Here are a few ideas/examples:
+
+* "Youssef" is a normal **user** of the application
+* "Susan" has **supervisor** permissions
+* "Adam" is an **administrator**

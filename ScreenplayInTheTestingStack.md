@@ -1,36 +1,27 @@
-## Screenplay in the testing stack
-The Screenplay framework is developed separately to any testing frameworks, it integrates with them via their own respective plugin-based hooks. Indeed, whilst Screenplay provides integrations for NUnit and SpecFlow out of the box, it is possible to [write integrations for other test frameworks].
+# Screenplay in the testing stack
+The core logic of Screenplay is developed independently of any testing frameworks. Integration is performed by small framework-specific plugin libraries.
 
-[write integrations for other test frameworks]: TestingIntegrations.md
+Following is a diagram showing Screenplay's place in the architecture of a test. Beginning from the test framework at the top, developers write test scenarios/cases as normal. The screenplay integration allows injection of *Screenplay objects* into those scenarios. These objects facilitate the execution of *tasks* - reusable pieces of high-level logic, written by the test developer. The lowest-level [building blocks of tasks] are *actions* and *questions*, of which there are many built-into Screenplay. These low-level operations interact with the software under test.
+
+[new test framework plugins]: TestingIntegrations.md
+[building blocks of tasks]: MakeupOfAScreenplayTest.md
 
 ![Architecture diagram showing Screenplay in the testing stack](ScreenplayInTheTestingStack.png)
 
-### Where is it appropriate to use Screenplay?
-Let's consider the three common types of tests (along with some brief definitions).
+## Test frameworks
+There are currently two test framework integration plugins available: [NUnit] & [SpecFlow]. There is documentation available for writing [new test framework plugins] if they are needed.
 
-#### Ideal: Acceptance tests
-Acceptance tests test the full application with no test fakes involved. The tests interact with the application in the same way *a real user* would. These are also known as "end to end" tests.
+> If you develop a plugin for a testing framework then *you are encouraged to share it* so that other developers may use the integration you have created.
 
-Acceptance tests are the ideal candidate for Screenplay test logic.
+### NUnit
+In an **NUnit**-based test, the test method will contain and execute a series of [Screenplay tasks]. In the [assert]/"then" part of your test, those tasks should return result values. Those result values should be used with normal NUnit assertions in the test method.
 
-#### Possibly useful: Integration tests
-Integration tests exercise a number of real class implementations together. There may or may not be some test fakes involved too. The test and expected outcome should make sense to a non-developer even if the test makes use of parts of the API which are not directly exposed to real users.
+[assert]: http://wiki.c2.com/?ArrangeActAssert
 
-You should consider whether Screenplay is suitable for this type of test. In some projects it is, in others it is not.
+### SpecFlow
+With a **SpecFlow** test, each SpecFlow *step binding* will typically execute a single Screenplay task. When using Screenplay and SpecFlow together, it's normal for your high-level tasks and your bindings to maintain a (mostly) one-to-one relationship.
 
-#### Unsuitable: Unit tests
-Unit tests work with just a single class, anything outside the class under test is replaced with *a test fake*. Because the test and the expected outcomes are isolated to the behaviour of a single class, they might not immediately make sense to a non-developer.
-
-Screenplay is not recommended for unit testing; it offers little benefit to this style of test.
-
-### Where to use Screenplay
-Screenplay lives at the level in which you would write the body of your test code. Integrations presently exist for both [NUnit] & [SpecFlow]. Screenplay's architecture allows [test framework plugins] to provide integrations with other testing backends.
-
-#### NUnit
-In an **NUnit**-based test, the full Screenplay logic would appear immediately within the test method. The test code would consist of invoking a number of [Screenplay tasks], typically finishing with one which returns a value from the software under test (the test result). The test ends with a normal assertion against that result.
-
-#### SpecFlow
-With a **SpecFlow** test, each SpecFlow *binding* would typically execute a single Screenplay task. When using Screenplay and SpecFlow together, it's normal for your tasks and your bindings to maintain a (mostly) one-to-one relationship. Assertions should live *outside* of the Screenplay tasks, within the bindings.
+As with NUnit above, *assertions should not be written into the Screenplay tasks*. Instead perform assertions in the "then" binding, using the result value from a task.
 
 [NUnit]: http://nunit.org/
 [SpecFlow]: http://specflow.org/

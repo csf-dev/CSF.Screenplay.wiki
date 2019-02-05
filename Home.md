@@ -1,15 +1,17 @@
-Screenplay is a *software design pattern* and accompanying library code which helps developers write reusable logic for [Behaviour Driven Development] tests. Screenplay [integrates with and extends the testing framework]. The recommended integration is for the [SpecFlow] testing framework. There is also an [NUnit] integration available.
+Screenplay is a *software design pattern* and accompanying library code which helps developers write reusable logic for [Behaviour Driven Development] (BDD) tests. It's [most useful for integration and acceptance testing]. When applied to *web application testing*, Screenplay is essentially a refinement of the [Page Object Pattern].
 
-Test logic is written and composed using [Screenplay's building blocks], which in-turn control the system under test.
+The Screenplay libraries are used as [plugins to a testing framework], such as [SpecFlow] (recommended) or [NUnit]. Test logic is written and composed using [Screenplay's building blocks], which in-turn control the system/software under test.
 
-Another important feature is the creation of detailed [test reports] which provide a step-by-step breakdown of what happened during the test. These reports may be viewed in a number of formats, including interactive HTML pages or plain human-readable text.
+As well as improving the reusability of test logic, Screenplay also produces [detailed reports] from the test execution. These reports, which may be converted into a number of formats, provide a step-by-step breakdown of what happened in the scenario, allowing quick diagnosis of failures.
 
 [Behaviour Driven Development]: https://en.wikipedia.org/wiki/Behavior-driven_development
-[integrates with and extends the testing framework]: ScreenplayInTheTestingStack
+[most useful for integration and acceptance testing]: WhereScreenplayIsUseful
+[plugins to a testing framework]: ScreenplayInTheTestingStack
 [Screenplay's building blocks]: MakeupOfAScreenplayTest
 [NUnit]: http://nunit.org/
 [SpecFlow]: http://specflow.org/
-[test reports]: GettingReports.md
+[detailed reports]: GettingReports.md
+[Page Object Pattern]: https://martinfowler.com/bliki/PageObject.html
 
 ## Tutorial: Your first test
 There are two step-by-step tutorials available for writing your first Screenplay tests:
