@@ -1,10 +1,9 @@
-# Screenplay in the testing stack
 The core logic of Screenplay is developed independently of any testing frameworks. Integration is performed by small framework-specific plugin libraries.
 
-Following is a diagram showing Screenplay's place in the architecture of a test. Beginning from the test framework at the top, developers write test scenarios/cases as normal. The screenplay integration allows injection of *Screenplay objects* into those scenarios. These objects facilitate the execution of *tasks* - reusable pieces of high-level logic, written by the test developer. The lowest-level [building blocks of tasks] are *actions* and *questions*, of which there are many built-into Screenplay. These low-level operations interact with the software under test.
+Following is a diagram showing Screenplay's place in the architecture of a test. Beginning from the test framework at the top, developers write test scenarios/cases as normal. The screenplay integration allows injection of *Screenplay objects* into those scenarios. These objects facilitate the execution of *tasks* - reusable pieces of high-level logic, written by the test developer. Through composition, high-level tasks execute lower-level tasks. The [lowest-level, most granular Screenplay operations] are *actions* and *questions*, of which there are many built-into Screenplay. Actions and questions interact with the software under test.
 
-[new test framework plugins]: TestingIntegrations.md
-[building blocks of tasks]: MakeupOfAScreenplayTest.md
+[new test framework plugins]: TestingIntegrations
+[lowest-level, most granular Screenplay operations]: MakeupOfAScreenplayTest
 
 ![Architecture diagram showing Screenplay in the testing stack](ScreenplayInTheTestingStack.png)
 

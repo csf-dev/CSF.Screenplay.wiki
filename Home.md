@@ -10,7 +10,7 @@ As well as improving the reusability of test logic, Screenplay also produces [de
 [Screenplay's building blocks]: MakeupOfAScreenplayTest
 [NUnit]: http://nunit.org/
 [SpecFlow]: http://specflow.org/
-[detailed reports]: GettingReports.md
+[detailed reports]: GettingReports
 [Page Object Pattern]: https://martinfowler.com/bliki/PageObject.html
 
 ## Tutorial: Your first test

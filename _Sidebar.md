@@ -1,7 +1,11 @@
-## What is Screenplay?
-* [Screenplay in the testing stack](ScreenplayInTheTestingStack.md)
-* [Makeup of a Screenplay test](MakeupOfAScreenplayTest.md)
-* [The cast & the stage](TheCastAndStage.md)
+## Concepts
+* [Screenplay's place in your tests](ScreenplayInTheTestingStack)
+* [When to use Screenplay](WhereScreenplayIsUseful)
+* [Screenplay building blocks](MakeupOfAScreenplayTest)
+* [The cast & stage](TheCastAndStage)
+* [Personas](Personas)
+* [Dependency injection](DependencyInjection)
+* [Getting reports](GettingReports)
 
 ## Tutorials
 * [NUnit](NUnitTutorial.md)

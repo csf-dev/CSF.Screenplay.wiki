@@ -1,4 +1,3 @@
-# Makeup of a Screenplay test
 In a Screenplay test, one or more **Actors** perform **Tasks** which describe their interactions with the software under test. High-level tasks are created by composing lower-level ones. The most granular interactions are named **Actions** ("do something") & **Questions** ("read/get something"). Actions & questions interact with the application under test by way of **Abilities**, provided by the actor.
 
 Of the kinds of objects mentioned above, developers writing Screenplay test logic are most likely to be concerned with **Tasks**.

@@ -1,4 +1,3 @@
-# Where is it appropriate to use Screenplay?
 *Screenplay is not a silver bullet*; some tests will benefit from using Screenplay and others will not. Used inappropriately Screenplay could hinder more than it helps.
 
 To explore where Screenplay is appropriate & recommended, let's consider a few kinds of automated test. Since terminology can differ between developers, each is discussed with a short definition.
