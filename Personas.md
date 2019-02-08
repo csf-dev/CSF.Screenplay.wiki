@@ -1,4 +1,3 @@
-# Personas
 A **persona** is a class which describes a well-known **actor**.  When used, it provides the actor's **name** and a set of **[abilities]**, serving as a template for configuring actor objects to a specification.
 
 Development teams are encouraged to create a persona class for each well-known actor. That persona should be used to create the actor and configure their normal abilities, corresponding to the actor's role in test scenarios.

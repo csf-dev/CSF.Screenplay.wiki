@@ -79,4 +79,4 @@ Additionally, you might notice that the cast in the example above was used with 
 
 [registry]: https://martinfowler.com/eaaCatalog/registry.html
 [NUnit]: http://nunit.org/
-[dependency injection]: DependencyInjection.md
+[dependency injection]: DependencyInjection
