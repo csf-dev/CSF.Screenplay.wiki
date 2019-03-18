@@ -17,8 +17,8 @@
 * [Configuring your integration]
 
 ## Writing Screenplay tests
-* [Getting an actor](Actors.md)
-    * [Personas (actor templates)](Personas.md)
+* [Getting an actor](GettingAnActor)
+    * [Personas (actor templates)](Personas)
 * [Writing tasks]
 * [Getting reports]
 * [Working with JSON APIs]
@@ -29,7 +29,7 @@
 ## Advanced Screenplay
 * [Reference](ScreenplayReference)
 * [Extending Screenplay]
-* [New test framework integrations](TestingIntegrations.md)
+* [New test framework integrations](TestingIntegrations)
 
 [Wiki homepage]: Home
 [the Selenium project]: https://github.com/csf-dev/CSF.Screenplay.Selenium
