@@ -10,7 +10,7 @@ Acceptance tests are **an ideal candidate** for Screenplay test logic.
 ## Unsuitable: Unit tests
 Unit tests test a single small unit of code, such as a class, in isolation. Anything external to the tested unit is replaced with [a test fake] or mock.
 
-[a test fake]: https://en.m.wikipedia.org/wiki/Mock_object
+[a test fake]: https://en.wikipedia.org/wiki/Mock_object
 
 Because the test & expected outcomes are specific only to that unit's responsibility, Screenplay is going to offer very little value.
 
