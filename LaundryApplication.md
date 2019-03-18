@@ -1,3 +1,0 @@
-# LaundryApplication
-
-[NUnitTutorial](NUnitTutorial.md)
