@@ -3,7 +3,8 @@ In a Screenplay test, one or more **Actors** perform **Tasks** which describe th
 Of the kinds of objects mentioned above, developers writing Screenplay test logic are most likely to be concerned with **Tasks**.
 
 <p align="center">
-<a href="ScreenplayArchitecture.png"><img width="407" height="133" src="ScreenplayArchitecture.png" alt="Screenplay architecture diagram"></a>
+<a href="ScreenplayArchitecture.png"><img width="407" height="133" src="ScreenplayArchitecture.png" alt="Screenplay architecture diagram"><br>
+Click for larger version</a>
 </p>
 
 ## Actors
