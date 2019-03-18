@@ -12,39 +12,20 @@
 * [SpecFlow](SpecFlowTutorial)
 
 ## Installing Screenplay
-* [Using Screenplay with NUnit]
-* [Using Screenplay with SpecFlow]
-* [Configuring your integration]
+* [Using Screenplay with NUnit](NUnitIntegration)
+* [Using Screenplay with SpecFlow](SpecFlowIntegration)
+* [Configuring your integration](IntegrationConfiguration)
 
 ## Writing Screenplay tests
 * [Getting an actor](GettingAnActor)
-    * [Personas (actor templates)](Personas)
-* [Writing tasks]
-* [Getting reports]
-* [Working with JSON APIs]
-* [Working with Selenium WebDriver]
-* [Using the stopwatch]
-* [Writing tests]
+    * [Personas](Personas)
+* [Writing tasks](WritingTasks)
+* [Working with JSON APIs](WorkingWithJsonAPIs)
+* [Working with Selenium WebDriver](ScreenplayForSelenium)
+* [Using the stopwatch](TheStopwatch)
+* [Writing tests](WritingTests)
 
 ## Advanced Screenplay
 * [Reference](ScreenplayReference)
-* [Extending Screenplay]
+* [Extending Screenplay](ExtendingScreenplay)
 * [New test framework integrations](TestingIntegrations)
-
-[Wiki homepage]: Home
-[the Selenium project]: https://github.com/csf-dev/CSF.Screenplay.Selenium
-[Extending Screenplay]: ExtendingScreenplay
-[Getting reports]: GettingReports
-[Using Screenplay with NUnit]: NUnitIntegration
-[Using Screenplay with SpecFlow]: SpecFlowIntegration
-[the SpecFlow section]: SpecFlowIntegration
-[Writing tasks]: WritingTasks
-[Working with JSON APIs]: WorkingWithJsonAPIs
-[Actors, cast and the stage]: ActorsCastAndStage
-[Configuring your integration]: IntegrationConfiguration
-[Using the stopwatch]: TheStopwatch
-[Writing tests]: WritingTests
-[Install the NuGet package]: NuGetPackages
-[Write some tasks]: WritingTasks
-[Write your tests]: WritingTests
-[Working with Selenium WebDriver]: ScreenplayForSelenium
