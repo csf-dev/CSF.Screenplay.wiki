@@ -55,7 +55,7 @@ You might also notice that the example above combined the use of a **[persona]**
 
 Using the Screenplay SpecFlow integration, the stage object is *shared across all bindings in the same test scenario*. It does not matter if your bindings are in the same class (like above) or in many classes. Inject the stage into the constructor of each and - within each test scenario - they will receive the same instance of the stage.
 
-[gherkin]: https://en.m.wikipedia.org/wiki/Cucumber_%28software%29#Gherkin_language
+[gherkin]: https://en.wikipedia.org/wiki/Cucumber_%28software%29#Gherkin_language
 [SpecFlow]: http://specflow.org/
 [persona]: Personas
 

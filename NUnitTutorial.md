@@ -67,7 +67,7 @@ public void A_new_item_is_added_to_the_top_of_the_list(ICast cast)
 }
 ```
 
-[given/when/then]: https://en.m.wikipedia.org/wiki/Given-When-Then
+[given/when/then]: https://en.wikipedia.org/wiki/Given-When-Then
 
 ## Step 4. Get an actor
 The starting point for almost any test is the **actor** - in this case Joe. Actors in NUnit tests come from the `ICast`. We also need to give this actor *the ability to use a web browser*. Web browser automation is non-trivial to configure and we don't want to repeat that configuration in every test. We'll get it from **dependency injection** so we can centralise that config later.
