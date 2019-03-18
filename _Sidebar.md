@@ -18,7 +18,6 @@
 
 ## Writing Screenplay tests
 * [Getting an actor](GettingAnActor)
-    * [Personas](Personas)
 * [Writing tasks](WritingTasks)
 * [Working with JSON APIs](WorkingWithJsonAPIs)
 * [Working with Selenium WebDriver](ScreenplayForSelenium)
