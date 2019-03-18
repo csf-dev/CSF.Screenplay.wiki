@@ -5,7 +5,7 @@ Following is a diagram showing Screenplay's place in the architecture of a test.
 [new test framework plugins]: TestingIntegrations
 [lowest-level, most granular Screenplay operations]: MakeupOfAScreenplayTest#actions-questions--tasks
 
-![Architecture diagram showing Screenplay in the testing stack](ScreenplayInTheTestingStack.png)
+<img align="right" width="360" height="513" src="ScreenplayInTheTestingStack.png" alt="Architecture diagram showing Screenplay in the testing stack">
 
 ## Test frameworks
 There are currently two test framework integration plugins available: [NUnit] & [SpecFlow]. There is documentation available for writing [new test framework plugins] if they are needed.
