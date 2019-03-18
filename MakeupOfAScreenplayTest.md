@@ -2,7 +2,9 @@ In a Screenplay test, one or more **Actors** perform **Tasks** which describe th
 
 Of the kinds of objects mentioned above, developers writing Screenplay test logic are most likely to be concerned with **Tasks**.
 
-<a href="ScreenplayArchitecture.png"><img align="center" width="407" height="133" src="ScreenplayArchitecture.png" alt="Screenplay architecture diagram"></a>
+<p align="center">
+<a href="ScreenplayArchitecture.png"><img width="407" height="133" src="ScreenplayArchitecture.png" alt="Screenplay architecture diagram"></a>
+</p>
 
 ## Actors
 All Screenplay tests begin with at least one **Actor**. The actor represents/simulates *something* or *someone* using the software under test. The most common kind of actor represents *a human user* interacting with the application. An actor could also be used to represent/simulate *an external application* which interacts with the software, like a *cron* or *Windows Task Scheduler* job.
