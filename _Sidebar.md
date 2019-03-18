@@ -20,7 +20,7 @@
 * [Getting an actor](GettingAnActor)
 * [Writing tasks](WritingTasks)
 * [Working with JSON APIs](WorkingWithJsonAPIs)
-* [Working with Selenium WebDriver](ScreenplayForSelenium)
+* [Working with Selenium WebDriver](https://github.com/csf-dev/CSF.Screenplay.Selenium#readme)
 * [Using the stopwatch](TheStopwatch)
 * [Writing tests](WritingTests)
 
