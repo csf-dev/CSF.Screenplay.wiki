@@ -8,14 +8,13 @@
 * [Getting reports](GettingReports)
 
 ## Tutorials
-* [NUnit](NUnitTutorial.md)
-* [SpecFlow](SpecFlowTutorial.md)
+* [NUnit](NUnitTutorial)
+* [SpecFlow](SpecFlowTutorial)
 
 ## Installing Screenplay
 * [Using Screenplay with NUnit]
 * [Using Screenplay with SpecFlow]
 * [Configuring your integration]
-    * [Configure dependency injection](DependencyInjection.md)
 
 ## Writing Screenplay tests
 * [Getting an actor](Actors.md)
@@ -42,11 +41,10 @@
 [Writing tasks]: WritingTasks
 [Working with JSON APIs]: WorkingWithJsonAPIs
 [Actors, cast and the stage]: ActorsCastAndStage
-[Configuring your integration]: ConfiguringIntegrations
+[Configuring your integration]: IntegrationConfiguration
 [Using the stopwatch]: TheStopwatch
 [Writing tests]: WritingTests
 [Install the NuGet package]: NuGetPackages
-[Configure your integration]: ConfiguringIntegrations
 [Write some tasks]: WritingTasks
 [Write your tests]: WritingTests
 [Working with Selenium WebDriver]: ScreenplayForSelenium

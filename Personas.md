@@ -27,7 +27,9 @@ public class Matthew : Persona
 
 ```
 
-In your own implementation you may grant the actor whichever abilities they should have. Abilities may be directly created or resolved from **dependency injection** via the provided instance of `IResolvesServices`.
+In your own implementation you may grant the actor whichever abilities they should have. Abilities may be directly created or resolved from **[dependency injection]** via the provided instance of `IResolvesServices`.
+
+[dependency injection]: DependencyInjection#using-di-with-personas
 
 ## Usage
 Both [the **Cast** and **Stage**] support the use of personas to get actors.
