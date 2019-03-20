@@ -1,20 +1,14 @@
 Screenplay is all about [Actors executing performable steps: tasks, actions & questions]. During a test, Screenplay automatically records the steps performed by each actor, along with their outcomes. These records may be saved to file as **reports**.
 
-Test developers should use the [Screenplay integration configuration] to set up writing report files.
+Test developers should use the [Screenplay integration configuration] to set up writing report files.  Here is a minimal example of the configuration to write a report file.
 
 ```csharp
-// IIntegrationConfigBuilder builder
-builder.UseReporting(r => r
-  .SubscribeToActorsCreatedInCast()
-  .WithScenarioRenderer(
-    JsonScenarioRenderer
-      .CreateForFile("Screenplay report.json")
-  )
-);
+// "builder" is an instance of IIntegrationConfigBuilder
+builder.UseReporting(r => r.WithReportJsonFile("Screenplay report.json"))
 ```
 
 ## Converting & reading reports
-Because of restrictions imposed by test frameworks and runners, reports are written as JSON files. [A conversion utility], part of Screenplay, may be used to convert the JSON reports into human-readable formats, such as:
+Because of restrictions imposed by test frameworks and runners, reports are written to JSON files. [A conversion utility], part of Screenplay, may be used to convert the JSON reports into human-readable formats, such as:
 
 * Plain text files
 * Rich HTML files (with folding/filtering)
