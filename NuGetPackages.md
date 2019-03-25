@@ -1,30 +1,28 @@
-*The content below is only preliminary notes and not a complete wiki page.*
+Screenplay is available for download via **the NuGet package manager**.
 
+## Desirable to all
+All developers should install the following two packages.  They represent the core of the Screenplay library.  Note that *Screenplay is not usable without a testing framework integration* (below).
 
-[Issue #171](https://github.com/csf-dev/CSF.Screenplay/issues/171) has been opened to fully write this page.
+* [CSF.Screenplay](https://www.nuget.org/packages/CSF.Screenplay/)
+* [CSF.Screenplay.Reporting](https://www.nuget.org/packages/CSF.Screenplay.Reporting/)
 
----
+## Integrations for testing frameworks
+Depending upon which testing framework you wish to use, you will need to install **one** (but not both) of the following two packages, for either the [NUnit integration] or the [SpecFlow integration].
 
-Provide a list of the NuGet packages, from most to least important.
+* [CSF.Screenplay.NUnit](https://www.nuget.org/packages/CSF.Screenplay.NUnit/)
+* [CSF.Screenplay.SpecFlow](https://www.nuget.org/packages/CSF.Screenplay.SpecFlow/)
 
-Choose a test-runner integration:
-* [NUnit integration]
-* [SpecFlow integration]
+[NUnit integration]: NUnitIntegration
+[SpecFlow integration]: SpecFlowIntegration
 
-Pick any optional abilities:
-* [Web browsing with Selenium WebDriver]
-* [Consuming JSON APIs]
+## Optional packages
+These packages are useful for specific circumstances.
 
-Reporting is recommended:
-* [Text reporting]
-* [HTML reporting]
+### Creating HTML reports
+The package [CSF.Screenplay.Reporting.JsonToHtml](https://www.nuget.org/packages/CSF.Screenplay.Reporting.JsonToHtml/) is a small command-line conversion application which converts JSON reports (written by the Screenplay core reporting library) into an HTML format.
 
-These all depend upon [the core Screenplay package], but that package is not particularly useful on its own.
+### Testing JSON/REST APIs
+The package [CSF.Screenplay.WebApis](https://www.nuget.org/packages/CSF.Screenplay.WebApis/) provides an ability as well as tasks, actions and questions for the testing of JSON web APIs.
 
-[NUnit integration]: https://www.nuget.org/packages/CSF.Screenplay.NUnit
-[SpecFlow integration]: https://www.nuget.org/packages/CSF.Screenplay.SpecFlow
-[Text reporting]: https://www.nuget.org/packages/CSF.Screenplay.Reporting
-[HTML reporting]: https://www.nuget.org/packages/CSF.Screenplay.Reporting.Html
-[Web browsing with Selenium WebDriver]: https://www.nuget.org/packages/CSF.Screenplay.Selenium
-[Consuming JSON APIs]: https://www.nuget.org/packages/CSF.Screenplay.JsonApis
-[the core Screenplay package]: https://www.nuget.org/packages/CSF.Screenplay
+### Testing web applications with Selenium
+The package [CSF.Screenplay.Selenium](https://www.nuget.org/packages/CSF.Screenplay.Selenium/) provides an ability as well as many tasks, actions and questions for the testing of web applications with a Selenium Web Driver.
