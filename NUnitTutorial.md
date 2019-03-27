@@ -1,3 +1,7 @@
+*Please note: This tutorial is not yet complete.  [Issue #154](https://github.com/csf-dev/CSF.Screenplay/issues/154) is open to complete it.*
+
+---
+
 This tutorial will take you through writing your first Screenplay test with NUnit. Throughout this tutorial we will be writing tests for [a sample To-Do list application].
 
 These sample tests will use *web browser automation* to test the deployed application just like a normal user would.
