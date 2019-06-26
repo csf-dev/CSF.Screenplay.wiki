@@ -23,9 +23,9 @@ using CSF.Screenplay.Integration;
 
 public class IntegrationConfig : IIntegrationConfig
 {
-  public void Configure(IIntegrationConfigBuilder builder)
-  {
-  }
+  public void Configure(IIntegrationConfigBuilder builder)
+  {
+  }
 }
 ```
 
@@ -42,28 +42,34 @@ Even though these are empty there are a few things to point out:
 *  We have added an `ICast` parameter to each.
 
 ```csharp
+using NUnit.Framework;
 using CSF.Screenplay;
 using CSF.Screenplay.NUnit;
 
-[Test, Screenplay]
-public void A_new_item_can_be_added_to_an_empty_list(ICast cast)
+
+[TestFixture]
+public class SampleTest
 {
-  // Given Joe opens an empty to-do list
+  [Test, Screenplay]
+  public void A_new_item_can_be_added_to_an_empty_list(ICast cast, BrowseTheWeb browseTheWeb)
+  {
+    // Given Joe opens an empty to-do list
 
-  // When Joe adds a new item called "Wash dishes"
+    // When Joe adds a new item called "Wash dishes"
 
-  // Then the top item should be called "Wash dishes"
-}
+    // Then the top item should be called "Wash dishes"
+  }
 
-[Test, Screenplay]
-public void A_new_item_is_added_to_the_top_of_the_list(ICast cast)
-{
-  // Given Joe opens an empty to-do list
-  // And he has added an item called "Buy bread"
+  [Test, Screenplay]
+  public void A_new_item_is_added_to_the_top_of_the_list(ICast cast, BrowseTheWeb browseTheWeb)
+  {
+    // Given Joe opens an empty to-do list
+    // And he has added an item called "Buy bread"
 
-  // When Joe adds a new item called "Buy shampoo"
+    // When Joe adds a new item called "Buy shampoo"
 
-  // Then the top item should be called "Buy shampoo"
+    // Then the top item should be called "Buy shampoo"
+  }
 }
 ```
 
@@ -108,21 +114,22 @@ Both test designs share the same first step: *"Given Joe opens an empty to-do li
 using CSF.Screenplay.Actors;
 using CSF.Screenplay.Performables;
 using CSF.Screenplay.Selenium.Builders;
+using CSF.Screenplay.Selenium.Models;
 
 public class OpenAnEmptyToDoList : Performable
 {
-    protected override string GetReport(INamed actor)
-    {
-        return $"{actor.Name} opens an empty to-do list.";
-    }
+  protected override string GetReport(INamed actor)
+  {
+    return $"{actor.Name} opens an empty to-do list.";
+  }
 
-    protected override void PerformAs(IPerformer actor)
-    {
-        // You may need to update the URL based on your test hosting
-        actor.Perform(OpenTheirBrowserOn.TheUrl("http://localhost/"));
-        var thePage = new CssSelector("body", "the page");
-        actor.Perform(Wait.Until(thePage).IsVisible());
-    }
+  protected override void PerformAs(IPerformer actor)
+  {
+    // You may need to update the URL based on your test hosting
+    actor.Perform(OpenTheirBrowserOn.TheUrl("http://localhost/"));
+    var thePage = new CssSelector("body", "the page");
+    actor.Perform(Wait.Until(thePage).IsVisible());
+  }
 }
 ```
 
@@ -167,34 +174,35 @@ Let's create a task to add a new to-do item. This task will build on the previou
 using CSF.Screenplay.Actors;
 using CSF.Screenplay.Performables;
 using CSF.Screenplay.Selenium.Builders;
+using CSF.Screenplay.Selenium.Models;
 
 public class AddAToDoItem : Performable
 {
-    readonly string item;
+  readonly string item;
 
-    protected override string GetReport(INamed actor)
-    {
-        return $"{actor.Name} adds a to-do item named '{item}'.";
-    }
+  protected override string GetReport(INamed actor)
+  {
+    return $"{actor.Name} adds a to-do item named '{item}'.";
+  }
 
-    protected override void PerformAs(IPerformer actor)
-    {
-        var newItemTextbox = new CssSelector("#newItemText", "the new-item text box");
-        actor.Perform(Enter.TheText(item).Into(newItemTextbox));
-        
-        var theAddButton = new CssSelector("#newItemButton", "the add-item button");
-        actor.Perform(Click.On(theAddButton));
-    }
+  protected override void PerformAs(IPerformer actor)
+  {
+    var newItemTextbox = new CssSelector("#newItemText", "the new-item text box");
+    actor.Perform(Enter.TheText(item).Into(newItemTextbox));
 
-    public AddAToDoItem(string item)
-    {
-        this.item = item;
-    }
-    
-    public static IPerformable Named(string item)
-    {
-        return new AddAToDoItem(item);
-    }
+    var theAddButton = new CssSelector("#newItemButton", "the add-item button");
+    actor.Perform(Click.On(theAddButton));
+  }
+
+  public AddAToDoItem(string item)
+  {
+    this.item = item;
+  }
+
+  public static IPerformable Named(string item)
+  {
+    return new AddAToDoItem(item);
+  }
 }
 ```
 
@@ -231,33 +239,36 @@ So far, the two tasks we have written have *done something* but haven't returned
 using CSF.Screenplay.Actors;
 using CSF.Screenplay.Performables;
 using CSF.Screenplay.Selenium.Builders;
+using CSF.Screenplay.Selenium.Models;
 
-public class ReadTheTopToDoItem : Performable<string>
+public class TheTopToDoItem : Performable<string>, IQuestion<string>
 {
-    protected override string GetReport(INamed actor)
-    {
-        return $"{actor.Name} reads the top to-do item.";
-    }
+  protected override string GetReport(INamed actor)
+  {
+    return $"{actor.Name} reads the top to-do item.";
+  }
 
-    protected override string PerformAs(IPerformer actor)
-    {
-        var topItem = new CssSelector("#toDoList :first-child", "the top to-do item");
-        var text = actor.Perform(TheText.Of(topItem));
-        return text;
-    }
+  protected override string PerformAs(IPerformer actor)
+  {
+    var topItem = new CssSelector("#toDoList :first-child", "the top to-do item");
+    var text = actor.Perform(TheText.Of(topItem));
+    return text;
+  }
+
+  public static IQuestion<string> FromTheList() => new TheTopToDoItem();
 }
 ```
 
-Notice how this class derives from the generic `Performable<TReturn>`? This is how we create a task which returns a value. The other difference between this and previous examples is that the `Perform` method returns a value rather than being `void`.
+Notice how this class derives from the generic `Performable<TReturn>` and implements `IQuestion<string>`? This is how we create a task which returns a value. The other difference between this and previous examples is that the `Perform` method returns a value rather than being `void`.
 
 Integrating this into the test and finishing off this scenario is now easy. Replace the last pseudo-code comment with the following.
 
 ```csharp
-var theText = Then(joe).Should<ReadTheTopToDoItem>();
+var theText = Then(joe).ShouldRead(TheTopToDoItem.FromTheList());
 Assert.That(theText, Is.EqualTo("Wash dishes"));
 ```
 
-> Notice that the assertion logic *remains in the NUnit test case*. It is a bad idea to put assertion logic into your Screenplay tasks because it makes them less reusable.
+> Notice that the assertion logic *remains in the NUnit test case*. It is a bad idea to put assertion logic into your Screenplay questions because it makes them less reusable.
 
 ## Step 9. A complete example
 Let's see the second test case (from step three), completed using Screenplay. We won't need to write any extra tasks for this, because the ones we already have are sufficient.
@@ -274,7 +285,7 @@ public void A_new_item_is_added_to_the_top_of_the_list(ICast cast, BrowseTheWeb 
 
   When(joe).AttemptsTo(AddAToDoItem.Named("Buy shampoo"));
 
-  var theText = Then(joe).Should<ReadTheTopToDoItem>();
+  var theText = Then(joe).ShouldRead(TheTopToDoItem.FromTheList());
   Assert.That(theText, Is.EqualTo("Buy shampoo"));
 }
 ```
